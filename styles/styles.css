@@ -1,0 +1,72 @@
+.menu {
+  position: relative;
+  background-color: rgba(127, 127, 127, 0.8);
+  flex-direction: row-reverse;
+  height: 20px;
+  width: 800px;
+  transform: rotate(90deg);
+  margin-top: 300px;
+  left: -400px;
+  transition-duration: 1s;
+}
+
+.menu:hover {
+  position: relative;
+  transition-duration: 1s;
+  left: 20px;
+}
+
+.menu_text {
+  color: white;
+  text-align: center;
+  justify-content: center;
+  text-transform: uppercase;
+}
+
+.menu_text:hover {
+  color: none;
+}
+
+.menu_part {
+  position: relative;
+  bottom: -20px;
+}
+
+.menu_part_list {
+    display: block;
+  transform: rotate(-90deg);
+  height: 714px;
+  width: 382px;
+  background-color: rgba(127, 127, 127, 0.8);
+  margin-left: 233px;
+  margin-top: -180px;
+  align-content: center;
+  text-transform: uppercase;
+  text-decoration: none;
+  row-gap: 20px;
+  list-style-type: none;
+}
+
+.menu_part_list_item {
+    display: flex;
+    column-gap: 10px;
+}
+
+.menu_part_list_item_link {
+  text-decoration: none;
+  color: white;
+  transition-duration: 300ms;
+}
+
+.menu_part_list_item_link:hover {
+  color: orange;
+}
+
+.menu_part_list_item_shape {
+    display: flex;
+    width: 10px;
+    height: 10px;
+    transform: rotate(45deg);
+    background-color: orange;
+    border: 1px solid black;
+}
